@@ -43,26 +43,39 @@ Contracting for **Ichnos Protocol Pte. Ltd.**, building a Catena-X/Tractus-X-com
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamran45dev&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
 
-### 💼 Client projects
+### 💼 Client & freelance projects
+
+Alongside the Ichnos Protocol contract, I take on freelance web development and Google Ads work for small businesses — usually building the site, then running and tracking the search ads that drive traffic to it.
 
 **[KL Plumber](https://www.kl-plumber.com)** — *Plumber Website and Google Ads*
-Built in React with service/area pages, a gallery, an FAQ, and prominent Call/WhatsApp buttons. Also run their Google Search ads with call/WhatsApp conversion tracking — 6.9% CTR and 22% of clicks converting to a tap in the first 10 days.
+- **What it does:** An emergency plumbing company in Kuala Lumpur needed a site built to turn visitors into phone calls, not just pageviews.
+- **What I built:** A React site with service and area pages, a photo gallery, an FAQ, and large, sticky Call/WhatsApp buttons on every page.
+- **Ads & tracking:** Set up and manage their Google Search ads, with conversion tracking wired directly to the Call/WhatsApp buttons.
+- **Result:** 6.9% CTR and 22% of clicks converting to a tap on Call or WhatsApp in the first 10 days.
 `React` `JavaScript` `Google Ads` `SEO`
 
 **NK Tandem** — *Agency Website with 3D and Live Demos*
-My own agency's site — visitors type their business name and watch a sample homepage build itself, plus a live globe and 3D showcases. Built with Next.js, TypeScript, Tailwind CSS and Three.js; scores 97–99/100 on Google's mobile speed test despite the 3D.
+- **What it does:** The site for my own small agency — a visitor types their business name and watches a sample homepage build itself.
+- **What I built:** A live rotating globe, 3D product showcases, and a working call-booking demo with Next.js, TypeScript, Tailwind CSS and Three.js, plus a contact form and Google Ads tracking.
+- **Performance:** 97–99/100 on Google's mobile speed test despite the 3D content.
 `Next.js` `TypeScript` `Three.js` `Tailwind CSS`
 
-**[Truline Renovation](https://www.truelinerenovation.com)** — *Home Repair Website, 8 Pages*
-A homepage plus 7 service pages built around real job photos, with a WhatsApp-a-photo-for-a-quote flow. Also handled the domain, hosting, logo redraw and a Google Search ads campaign.
+**[Trueline Renovation](https://www.truelinerenovation.com)** — *Home Repair Website, 8 Pages*
+- **What it does:** A home repair company across Kuala Lumpur and Selangor needed a site built around real completed jobs, not stock photos.
+- **What I built:** A homepage plus 7 service pages, with a WhatsApp-a-photo-for-a-quote flow.
+- **Beyond the build:** Domain registration, hosting, a redrawn logo, and a Google Search ads campaign.
 `Web Design` `HTML` `CSS` `JavaScript` `Google Ads`
 
 **[Aplus Renovators](https://www.aplusrenovators.com)** — *Landing Pages for Google Ads*
-Mobile-first landing page plus 7 service-specific pages for ad traffic — no long forms, just tracked Call/WhatsApp buttons.
+- **What it does:** Dedicated landing pages for Google Ads traffic, instead of a generic homepage.
+- **What I built:** A main page plus 7 service-specific pages, mobile-first, with no long forms — just tracked Call/WhatsApp buttons.
+- **Tracking:** Every button tracked through Google Tag Manager so the owner can see which ads and pages convert.
 `Landing Page` `HTML` `CSS` `JavaScript` `Google Tag Manager`
 
 **[JND Plumbing](https://www.jndplumbing.com)** — *Google Ads and Tracking for a Plumber*
-Manage Google Ads and added call/WhatsApp conversion tracking on top of a site built by another developer.
+- **What it does:** A plumbing company across Kuala Lumpur and Selangor, on a site built by another developer.
+- **What I do:** Manage their Google Ads account and added conversion tracking, so every Call/WhatsApp tap from an ad is counted.
+- **Scope:** Ads, tracking, and ongoing website support.
 `Google Ads` `PPC` `Conversion Tracking` `Google Tag Manager`
 
 ### 📌 Pinned repos
