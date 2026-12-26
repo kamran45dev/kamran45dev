@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Kamran 👋
 
-<!--
-**kamran45dev/kamran45dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer based in Kuala Lumpur, Malaysia, building Catena-X / Tractus-X dataspace systems for the EV battery value chain.
 
-Here are some ideas to get you started:
+### 🔧 What I'm working on
+Contracting for **Ichnos Protocol Pte. Ltd.**, building a Catena-X/Tractus-X-compliant **battery passport** dataspace covering a multi-tier supply chain (raw materials → precursor → electrode → cell → module → manufacturer). This includes:
+- Eclipse Dataspace Components (EDC) connectors
+- Digital Twin Registries (DTR)
+- Decentralized Identifiers (DIDs) and Verifiable Credential issuance
+- Catena-X PCF (product carbon footprint) aspect models
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Stack
+`Node.js` · `Express` · `React` / `Redux` · `PostgreSQL` · `Docker`
+
+### 📌 Pinned repos
+A mix of client and personal projects — see below.
+
+### 📫 Reach me
+- LinkedIn: [kamran-ali-fullstack](https://www.linkedin.com/in/kamran-ali-fullstack/)
+- Email: kamran45.dev@gmail.com
